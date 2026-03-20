@@ -13,7 +13,7 @@ rust-version = "1.63"
 clap = { version = "3.2.16", features = ["derive", "env"] }
 thiserror = "1.0.32"
 flate2 = "1.0.24"
-tar = "0.4.38"
+tar = "0.4.45"
 
 [dev_dependencies]
 assert_cmd = "2.0.4"
